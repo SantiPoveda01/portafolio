@@ -282,6 +282,8 @@ nav ul a:hover,nav ul a.on{color:var(--or)}
 .cert dt{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
 .cert dd{margin:0;font-family:var(--mono);font-size:12.5px;overflow-wrap:anywhere}
 .live{color:var(--or)}
+.cert.dip{grid-column:1/-1}
+.cert.dip::after{width:320px;height:320px;right:-90px;top:-110px}
 .mini{margin-top:16px;border:1px solid var(--line);background:transparent;border-radius:999px;padding:0 14px;min-height:38px;font-family:var(--mono);font-size:12px;cursor:pointer;color:var(--soft)}
 .mini:hover{border-color:var(--or);color:var(--or)}
 /* contact */
@@ -575,8 +577,17 @@ nav ul a{padding:10px 8px}
 <section class="band certs" id="certificaciones" style="border-top:1px solid var(--line)">
  <div class="wrap">
   <p class="mono" style="margin:0 0 10px">Formación complementaria</p>
-  <h2>Licencias y certificaciones</h2>
+  <h2>Diplomados y certificaciones</h2>
   <div class="certgrid">
+   <article class="cert dip">
+    <div class="top"><span class="mono">Diplomado</span><span class="mono live">● Finalizado</span></div>
+    <h3>Diplomado en Digital Planner</h3>
+    <p class="iss">Universidad Sergio Arboleda</p>
+    <dl>
+     <div><dt>Inicio</dt><dd>octubre 2026</dd></div>
+     <div><dt>Proyecto final</dt><dd>Estrategia de medios para la campaña de fin de año de Avianca</dd></div>
+    </dl>
+   </article>
    <article class="cert">
     <div class="top"><span class="mono">Certificado</span><span class="mono">Ago 2025</span></div>
     <h3>Responsible Prompting: Maximize AI in Your Business</h3>
